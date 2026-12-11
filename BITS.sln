@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BITS", "BITS\BITS.csproj", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BITSDataTests", "BITSDataTests\BITSDataTests.csproj", "{9EAB51B8-68D8-41E2-AE05-90E7AD7F11F1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BITSWebAPI", "BITSWebAPI\BITSWebAPI.csproj", "{7E136633-D3D9-47BF-BBE3-AE4BF544D411}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{9EAB51B8-68D8-41E2-AE05-90E7AD7F11F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9EAB51B8-68D8-41E2-AE05-90E7AD7F11F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9EAB51B8-68D8-41E2-AE05-90E7AD7F11F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E136633-D3D9-47BF-BBE3-AE4BF544D411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E136633-D3D9-47BF-BBE3-AE4BF544D411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E136633-D3D9-47BF-BBE3-AE4BF544D411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E136633-D3D9-47BF-BBE3-AE4BF544D411}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
