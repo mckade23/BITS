@@ -1,0 +1,14 @@
+# Private database credentials
+mySqlSettings.json
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Test results
+TestResults/
